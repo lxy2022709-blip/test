@@ -1,0 +1,6 @@
+[
+  {"drugName": "阿司匹林", "geneName": "CYP2C9", "interaction": "代谢减慢，出血风险增加"},
+  {"drugName": "氯吡格雷", "geneName": "CYP2C19", "interaction": "疗效降低，心血管事件风险升高"},
+  {"drugName": "华法林", "geneName": "VKORC1", "interaction": "剂量需求降低，出血风险增加"},
+  {"drugName": "奥美拉唑", "geneName": "CYP2C19", "interaction": "代谢减慢，血药浓度升高"}
+]
